@@ -1,0 +1,6 @@
+{
+  "name": "smartprinter.in Store & Kiosk Locator",
+  "description": "Find the nearest smartprinter.in print shops and 24/7 self-service kiosks on Google Maps with real-time directions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
